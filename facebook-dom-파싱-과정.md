@@ -14,5 +14,5 @@
 <form rel="async" class="commentable_item" method="post" data-ft="{&quot;tn&quot;:&quot;]&quot;}" action="/ajax/ufi/modify.php" onsubmit="return window.Event &amp;&amp; Event.__inlineSubmit &amp;&amp; Event.__inlineSubmit(this,event)" id="u_0_2a">
 ```
 
-이 폼을 찾고, 그 div 를 찾고, previousSibling으로 저 content가 있는 dom(_1dwg _1w_m _2ph_)을 찾음
+이 폼을 찾고, 그 div 를 찾고, previousSibling으로 저 content가 있는 dom(`_1dwg _1w_m _2ph_`)을 찾음
 내려가서 `<div class="_1dwg _1w_m _2ph_">` 찾고 p랑 a 긁어오면 됨
