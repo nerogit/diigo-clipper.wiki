@@ -1,0 +1,1 @@
+`$(".PermalinkOverlay-modal .js-tweet-text-container").text()`
